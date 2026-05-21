@@ -6,6 +6,9 @@ import sys
 def ft_inventory_system() -> None:
     print("=== Inventory System Analysis ===")
     entries = sys.argv[1:]
+    if not entries:
+        print("No parameters were entered")
+        return
     invetory: dict[str, int] = {}
     for entry in entries:
         try:
